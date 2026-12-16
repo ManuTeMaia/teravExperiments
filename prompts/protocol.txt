@@ -1,0 +1,13 @@
+Survey each region in order. For every region give visible abnormalities, no visible change, unclear or not assessable, with supporting morphology and projection.
+1. Technical quality, rotation, inspiration, exposure and field of view.
+2. Thoracic wall, soft tissues and subcutaneous tissues.
+3. Ribs, sternum, vertebrae and included shoulder girdle.
+4. Diaphragm, costophrenic angles and visible cranial abdomen.
+5. Pleural space, fissures, lung margins and chest wall relationship.
+6. Mediastinal width, position, contours and visible lymph nodes.
+7. Tracheal course, lumen, carina and main bronchi.
+8. Visible esophagus and adjacent structures.
+9. Cardiac silhouette size, shape, position and contact surfaces.
+10. Great vessels, pulmonary arteries and veins.
+11. Pulmonary volume, opacity, distribution, airway patterns and focal lesions.
+12. Incidental changes and devices.
