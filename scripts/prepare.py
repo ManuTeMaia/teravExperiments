@@ -1,7 +1,11 @@
 """Inspect selected studies in ZIPs without unpacking the dataset."""
 import argparse
 import csv
-import hashlib
+from collections import Counter
+if __package__:
+    from .session_review import SessionAudit, ReviewSet
+else:
+    from session_review import SessionAudit, ReviewSet
 import io
 import json
 from pathlib import Path
@@ -30,54 +34,6 @@ class ArchiveIndex:
             return archive.read(member)
 
 
-class Study:
-    def __init__(self, rows, index, patient):
-        import pydicom
-        self.selected = {}
-        self.audit = []
-        for row in rows:
-            d = pydicom.dcmread(io.BytesIO(index.read(row['file_name'])))
-            if str(d.PatientID).strip() != patient or not d.StudyInstanceUID:
-                raise ValueError('Patient or study identifier mismatch')
-            self.audit.append([str(getattr(d, k, '')) for k in
-                               ('StudyInstanceUID', 'StudyDate', 'StudyTime', 'AcquisitionTime',
-                                'ViewPosition', 'SOPInstanceUID', 'BurnedInAnnotation')])
-            if row['selected_for_pair'] == '1':
-                self.selected[row['projection']] = d
-        self.validate(self.audit)
-
-    @staticmethod
-    def validate(rows):
-        if len({r[0] for r in rows}) != 1 or len({r[1] for r in rows if r[1]}) > 1:
-            raise ValueError('Ambiguous session')
-        if len({r[5] for r in rows if r[5]}) != len(rows):
-            raise ValueError('Missing or repeated SOPInstanceUID')
-
-    def export(self, item, folder):
-        import numpy as np
-        from PIL import Image
-        from pydicom.pixels import apply_modality_lut
-        hashes = []
-        for view in item['views']:
-            d = self.selected[view]
-            if d.PhotometricInterpretation not in ('MONOCHROME1', 'MONOCHROME2'):
-                raise ValueError('Unsupported photometric interpretation')
-            x = apply_modality_lut(d.pixel_array, d).astype(float)
-            low, high = np.percentile(x, (2, 98))
-            if x.ndim != 2 or not high > low:
-                raise ValueError('Invalid frame')
-            y = np.clip((x-low)/(high-low), 0, 1)
-            if d.PhotometricInterpretation == 'MONOCHROME1':
-                y = 1-y
-            buffer = io.BytesIO()
-            Image.fromarray(np.rint(y*255).astype('uint8')).save(buffer, format='PNG')
-            blob = buffer.getvalue()
-            digest = hashlib.sha256(blob).hexdigest()
-            (folder / (digest+'.png')).write_bytes(blob)
-            hashes.append(digest)
-        return hashes
-
-
 def prepare(args):
     root = args.root
     def rows(name):
@@ -92,20 +48,34 @@ def prepare(args):
         return
     if not wanted or wanted != index.files.keys():
         raise ValueError('Incomplete inventory')
-    folder = root / 'images'
-    folder.mkdir(exist_ok=True)
-    pending = []
-    for line in (root / 'blind_index.jsonl').read_text().splitlines():
-        item = json.loads(line)
-        if item['split'] != args.split:
-            continue
+    import pydicom
+    target = root / (args.split+'.audit.jsonl')
+    if target.exists():
+        raise FileExistsError(target)
+    items = [json.loads(line) for line in (root/'blind_index.jsonl').read_text().splitlines()]
+    items = [i for i in items if i['split']==args.split]
+    if len(items)!=len(patients) or set(patients)!={i['pair_key'] for i in items}:
+        raise ValueError('Frozen selection mismatch')
+    headers = {}
+    for name, (path, member) in index.files.items():
+        with ZipFile(path) as z, z.open(member) as f:
+            headers[name] = pydicom.dcmread(f, stop_before_pixels=True)
+    counts = Counter(str(d.get('SOPInstanceUID') or '') for d in headers.values())
+    gallery = ReviewSet(root,args.split)
+    for item in items:
         k = item['pair_key']
-        study = Study([r for r in lookup if r['pair_key'] == k], index, patients[k])
-        item['hashes'] = study.export(item, folder)
-        pending.append(dict(**item, audit=study.audit, approved=False))
-    with (root / (args.split+'.review.jsonl')).open('x') as f:
-        for item in pending:
-            print(json.dumps(item), file=f)
+        group = [r for r in lookup if r['pair_key']==k]
+        if sorted(r['projection'] for r in group if r['selected_for_pair']=='1')!=sorted(item['views']):
+            raise ValueError('Selection mismatch')
+        audit = SessionAudit(patients[k],group,[headers[r['file_name']] for r in group],counts)
+        datasets = (pydicom.dcmread(io.BytesIO(index.read(r['file_name']))) for r in group)
+        gallery.add(item,audit,datasets)
+    version = gallery.save(args.split)
+    with target.open('x') as f:
+        for item in items:
+            item["version"] = version
+            print(json.dumps(item),file=f)
+    print(args.split, Counter(i['session_status'] for i in items), len(gallery.files)//2, 'frames')
 
 
 if __name__ == '__main__':

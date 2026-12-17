@@ -24,6 +24,22 @@ export const prompts = Object.fromEntries(
     readFileSync("prompts/" + k + ".txt", "utf8"),
   ]),
 );
+export function sessionAllowed(r: Record<string, unknown>) {
+  const d = r.decision as Record<string, unknown> | undefined;
+  return (
+    (r.initial_status === "verified" || r.initial_status === "requires_review") &&
+    r.session_status === "verified" &&
+    r.session_verified === true &&
+    r.approved === true &&
+    d?.session === "verified" &&
+    d.privacy === true && d.quality === true && d.views === true &&
+    [d.author, d.reason, d.finding, d.date].every(
+      (v) => typeof v === "string" && v.trim().length > 0,
+    ) &&
+    Number.isFinite(Date.parse(String(d.date)))
+  );
+}
+
 export function cohort(split: string, live: boolean): Pair[] {
   const rows = lines(
     "private/" + (live ? split + ".review" : "blind_index") + ".jsonl",
@@ -35,10 +51,16 @@ export function cohort(split: string, live: boolean): Pair[] {
     throw Error("Incomplete or duplicate cohort");
   if (live) {
     const baseline = cohort(split, false);
+    const audit = lines("private/" + split + ".audit.jsonl");
     if (
       rows.some(
         (r, i) =>
           r.pair_key !== baseline[i].pair_key ||
+          audit[i]?.pair_key !== r.pair_key ||
+          audit[i].initial_status !== r.initial_status ||
+          audit[i].version !== r.version ||
+          audit[i].code !== r.code ||
+          JSON.stringify(audit[i].hashes) !== JSON.stringify(r.hashes) ||
           JSON.stringify(r.views) !== JSON.stringify(baseline[i].views),
       )
     )
@@ -56,8 +78,7 @@ export function cohort(split: string, live: boolean): Pair[] {
       throw Error("Invalid pair");
     if (live) {
       if (
-        r.approved !== true ||
-        r.session_verified !== true ||
+        !sessionAllowed(r) ||
         r.hashes?.length !== 2
       )
         throw Error("Session and expert approval required");

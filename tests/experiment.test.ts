@@ -88,3 +88,15 @@ test("ambiguous timeout blocks automatic retries", async (t) => {
   );
   assert.throws(() => new Journal(path, rates, 1), /Unresolved/);
 });
+
+import { sessionAllowed } from "../src/experiment.ts";
+test("expert confirmation and separate approval are both mandatory", () => {
+  const decision = {session:"verified", privacy:true, quality:true, views:true,
+    author:"expert", reason:"checked", finding:"uncertain", date:"2026-12-17T00:00:00Z"};
+  const row = {initial_status:"requires_review", session_status:"verified",
+    approved:true, session_verified:true, decision};
+  assert.equal(sessionAllowed(row), true);
+  for (const change of [{approved:false}, {initial_status:"rejected"}, {decision:null},
+    {session_status:"requires_review"}, {decision:{...decision,reason:""}}])
+    assert.equal(sessionAllowed({...row,...change}), false);
+});

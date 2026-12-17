@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="ru"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'">
+<title>Terav · Проверка рентгенограмм</title>
+<style>
+*{box-sizing:border-box}body{background:#111619;color:#e4e9eb;font:15px/1.5 system-ui;margin:0 auto;max-width:1800px;padding:20px}header,nav,footer{display:flex;gap:12px;align-items:center;flex-wrap:wrap;margin-bottom:14px}strong{color:#b9dba7;letter-spacing:2px}small,aside{color:#b0bec3}button,select,input,textarea{background:#232e33;color:inherit;border:1px solid #47555b;padding:9px;border-radius:6px;font:inherit}button,select{cursor:pointer}button:hover{border-color:#b9dba7}button:disabled{opacity:.4}#grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(430px,100%),1fr));gap:12px}figure{margin:0;background:#000}figcaption{padding:8px;background:#20292e}img{width:100%;height:54vh;object-fit:contain;display:block}a{color:#b9dba7}section{padding:15px 0}label{display:inline-block;margin:6px 12px 6px 0}textarea{width:100%;min-height:68px}#export{margin-left:auto;background:#c6e5ad;color:#101e19}aside{margin-bottom:10px}#status{color:#efd195}dialog{max-width:98vw;max-height:98vh;padding:0;background:black;border:0}dialog img{width:auto;height:auto;max-width:none}dialog button{position:fixed;top:14px;right:18px}dialog::backdrop{background:#000d}
+</style>
+<header><strong>TERAV</strong><span id="title"></span><small>VetXRay v3 · Banzato, Burti, Zotti, Wodzinski · CC BY 4.0 · doi:10.5281/zenodo.23762009 · PNG из DICOM</small></header>
+<nav><button id="prev">←</button><select id="list"></select><button id="next">→</button><select id="mode"><option>Рабочее окно 2–98%</option><option>Полный диапазон</option></select><label><input type="checkbox" id="extras"> Дополнительные кадры</label><button id="export">Сохранить оценки JSON</button></nav>
+<aside>Проекции подписаны по таблице. Проверьте их визуально. Время исследования и съёмки указано относительно самого раннего времени в этом случае. Нажмите на снимок для просмотра 1:1.</aside>
+<div id="status"></div><div id="grid"></div>
+<section><label>Эксперт <input id="author" autocomplete="off"></label><label>Сеанс <select id="session"><option value="">Не проверен</option><option value="verified">Подтверждён</option><option value="requires_review">Нужны данные</option><option value="rejected">Отклонён</option></select></label>
+<label>Выпот <select id="finding"><option value="">Нет оценки</option><option>Не виден</option><option>Малый</option><option>Умеренный</option><option>Выраженный</option><option>Неопределённо</option><option>Неоценимо</option></select></label>
+<br><label><input type="checkbox" id="views"> Проекции верны</label><label><input type="checkbox" id="quality"> Изображения пригодны</label><label><input type="checkbox" id="privacy"> Проверено отсутствие идентификаторов и подсказок</label>
+<textarea id="reason" placeholder="Основание решения по сеансу, другие находки, потери деталей и замечания"></textarea></section>
+<footer><span id="progress"></span><small>Оценки хранятся в этой вкладке до закрытия. Сохраните JSON перед выходом.</small><label>Продолжить из JSON <input type="file" id="load" accept=".json"></label></footer>
+<dialog id="zoom"><button onclick="this.parentElement.close()">Закрыть ×</button><img alt="Снимок в исходном разрешении"></dialog>
+<script>
+const data=/*DATA*/, el=id=>document.getElementById(id), cases=data.cases;
+const fields=['session','finding','views','quality','privacy','reason'];
+let answers={},dirty=false;
+el('title').textContent=(data.split==='technical'?'Техническая выборка':'Пилот')+' · '+cases.length+' исследований';
+cases.forEach((c,i)=>el('list').add(new Option(c.code,i)));
+function current(){return cases[el('list').selectedIndex]}
+function time(s){return s==null?'?':'+'+Math.floor(s/3600)+'ч '+Math.floor(s%3600/60)+'м '+s%60+'с'}
+function paint(){
+ const c=current(), a=answers[c.code]||{}, i=el('list').selectedIndex;
+ el('prev').disabled=i===0;el('next').disabled=i===cases.length-1;
+ el('status').textContent=c.state==='rejected'?'Блокировка по идентификаторам':c.state==='verified'?'Заголовки согласованы. Требуется экспертная оценка.':'Нужно подтвердить единый сеанс. Проверьте также дополнительные кадры.';
+ el('grid').replaceChildren();
+ for(const f of c.frames.filter(f=>f.selected||el('extras').checked)){
+ const box=document.createElement('figure'),cap=document.createElement('figcaption'),img=new Image();
+ cap.textContent=(f.selected?'Пара':'Доп.')+' · '+f.view+' · Исследование '+(f.series??'?')+' · '+time(f.study)+' / '+time(f.acquisition);
+ img.src=el('mode').selectedIndex?f.full:f.image;img.alt=f.view;img.onclick=()=>{el('zoom').querySelector('img').src=img.src;el('zoom').showModal()};
+ box.append(cap,img);el('grid').append(box)}
+ for(const k of fields){const x=el(k);if(x.type==='checkbox')x.checked=!!a[k];else x.value=a[k]||''}
+ if(a.author)el('author').value=a.author;
+ update()
+}
+function update(){el('progress').textContent='С решением по сеансу '+Object.values(answers).filter(a=>a.session).length+' / '+cases.length}
+function record(){
+ const c=current(),a={author:el('author').value.trim(),date:new Date().toISOString()};
+ for(const k of fields){const x=el(k);a[k]=x.type==='checkbox'?x.checked:x.value}
+ answers[c.code]=a;dirty=true;update()
+}
+fields.forEach(k=>el(k).oninput=record);el('author').onchange=record;
+for(const id of ['mode','extras','list'])el(id).onchange=paint;
+el('prev').onclick=()=>{el('list').selectedIndex--;paint()};el('next').onclick=()=>{el('list').selectedIndex++;paint()};
+el('export').onclick=()=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([JSON.stringify({split:data.split,version:data.version,answers},null,2)],{type:'application/json'}));a.download=data.split+'-review.json';a.click();dirty=false};
+el('load').onchange=async e=>{try{const r=JSON.parse(await e.target.files[0].text());if(r.split!==data.split||r.version!==data.version||!r.answers)throw Error();if(!dirty||confirm('Заменить текущие оценки?')){answers=r.answers;dirty=false;paint()}}catch{alert('Проверьте файл и версию выборки')}};
+window.onbeforeunload=e=>{if(dirty){e.preventDefault();e.returnValue=''}};paint()
+</script></html>
