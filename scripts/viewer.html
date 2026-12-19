@@ -26,7 +26,11 @@ function time(s){return s==null?'?':'+'+Math.floor(s/3600)+'ч '+Math.floor(s%36
 function paint(){
  const c=current(), a=answers[c.code]||{}, i=el('list').selectedIndex;
  el('prev').disabled=i===0;el('next').disabled=i===cases.length-1;
- el('status').textContent=c.state==='rejected'?'Блокировка по идентификаторам':c.state==='verified'?'Заголовки согласованы. Требуется экспертная оценка.':'Нужно подтвердить единый сеанс. Проверьте также дополнительные кадры.';
+ const labels={different_studies:'разные Study UID',different_dates:'разные даты',time_gap:'интервал ≥ 15 мин',missing_time:'неполное время',clock_discrepancy:'расхождение часов',check_view:'проверить проекцию',missing_study:'нет Study UID',missing_patient:'нет Patient ID'};
+ const describe=items=>items.map(k=>labels[k]||k).join(', ');
+ const status=c.state==='rejected'?'Блокировка по идентификаторам':c.state==='verified'?'Заголовки пары согласованы. Требуется экспертная оценка.':'Нужно подтвердить сеанс пары. '+describe(c.reasons);
+ const gap=c.gap_seconds==null?'неизвестен':time(c.gap_seconds).slice(1);
+ el('status').textContent=status+' · Интервал между снимками пары '+gap+(c.extra_warnings.length?' · Дополнительные кадры (справочно) — '+describe(c.extra_warnings):'');
  el('grid').replaceChildren();
  for(const f of c.frames.filter(f=>f.selected||el('extras').checked)){
  const box=document.createElement('figure'),cap=document.createElement('figcaption'),img=new Image();

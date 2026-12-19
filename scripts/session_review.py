@@ -9,20 +9,40 @@ from pathlib import Path
 class SessionAudit:
     def __init__(self, patient, rows, datasets, sop_counts):
         self.reasons = []
+        self.extra_warnings = []
         self.frames = []
         self.state = 'verified'
         self.times = []
         for row, ds in zip(rows, datasets, strict=True):
             self.inspect(patient, row, ds, sop_counts)
-        if len({f['study'] for f in self.frames}) > 1:
-            self.flag('different_studies')
-        for field in ('study_time', 'acquired'):
-            times = [f[field] for f in self.frames if f[field]]
-            if len({t.date() for t in times}) > 1:
-                self.flag('different_dates')
-            if times and (max(times)-min(times)).total_seconds() >= 900:
-                self.flag('time_gap')
+        pair = [f for f in self.frames if f['selected']]
+        if len(pair) != 2:
+            raise ValueError('Expected exactly two selected frames')
+        for reason in self.discrepancies(pair):
+            self.flag(reason)
+        for extra in self.frames:
+            if not extra['selected']:
+                for selected in pair:
+                    for reason in self.discrepancies([selected, extra]):
+                        self.warn(reason)
         self.origin = min(self.times, default=None)
+        ac = [f['acquired'] for f in pair]
+        self.gap_seconds = int(abs((ac[1]-ac[0]).total_seconds())) if all(ac) else None
+
+    @staticmethod
+    def discrepancies(frames):
+        if len({f['study'] for f in frames}) > 1:
+            yield 'different_studies'
+        for field in ('study_time', 'acquired'):
+            times = [f[field] for f in frames if f[field]]
+            if len({t.date() for t in times}) > 1:
+                yield 'different_dates'
+            if times and (max(times)-min(times)).total_seconds() >= 900:
+                yield 'time_gap'
+
+    def warn(self, reason):
+        if reason not in self.extra_warnings:
+            self.extra_warnings.append(reason)
 
     def flag(self, reason, reject=False):
         if reason not in self.reasons:
@@ -41,6 +61,8 @@ class SessionAudit:
             return None
 
     def inspect(self, patient, row, ds, counts):
+        # Patient and SOP integrity remain mandatory for every displayed frame.
+        note = self.flag if row['selected_for_pair'] == '1' else self.warn
         pid = str(ds.get('PatientID') or '').strip()
         if not pid:
             self.flag('missing_patient')
@@ -51,18 +73,18 @@ class SessionAudit:
             self.flag('invalid_or_duplicate_sop', True)
         study = str(ds.get('StudyInstanceUID') or '')
         if not study:
-            self.flag('missing_study')
+            note('missing_study')
         date = ds.get('StudyDate')
         st = self.timestamp(date, ds.get('StudyTime'))
         ac = self.timestamp(ds.get('AcquisitionDate') or date, ds.get('AcquisitionTime'))
         if not st or not ac:
-            self.flag('missing_time')
+            note('missing_time')
         if st and ac and abs((ac-st).total_seconds()) >= 900:
-            self.flag('clock_discrepancy')
+            note('clock_discrepancy')
         self.times.extend(t for t in (st, ac) if t)
         view = str(ds.get('ViewPosition') or '').strip().upper()
         if view and view != row['projection']:
-            self.flag('check_view')
+            note('check_view')
         self.frames.append(dict(study=study, study_time=st, acquired=ac, view=view,
                                 projection=row['projection'], selected=row['selected_for_pair']=='1',
                                 annotation=str(ds.get('BurnedInAnnotation') or 'unknown')))
@@ -121,9 +143,11 @@ class ReviewSet:
                     hashes[frame['view']] = files[0][1]
         frames.sort(key=lambda f:(not f['selected'], f['view']!='LL'))
         code = 'Case-%03d' % (len(self.cases)+1)
-        self.cases.append(dict(code=code, frames=frames, state=audit.state, reasons=audit.reasons))
+        status = dict(reasons=audit.reasons, extra_warnings=audit.extra_warnings,
+                      gap_seconds=audit.gap_seconds)
+        self.cases.append(dict(code=code, frames=frames, state=audit.state, **status))
         item.update(code=code, session_status=audit.state, initial_status=audit.state,
-                    reasons=audit.reasons, session_verified=False, approved=False,
+                    **status, session_verified=False, approved=False,
                     decision=None, hashes=[hashes[v] for v in item['views']] if hashes else [])
 
     def save(self, split):
