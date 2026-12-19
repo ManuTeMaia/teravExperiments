@@ -1,0 +1,170 @@
+{
+  "pairs": [
+    {
+      "pair_key": "Case-001",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "2576e3829317c92ee4ea1c4324d9789efa1290f1ac7984bc20e36ada1505b569",
+        "6fa4324465612a6dd4cddb93db4d2ddf8920680fc233d31c20dbd89f3f264dc0"
+      ],
+      "initial_status": "verified"
+    },
+    {
+      "pair_key": "Case-002",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "bd59b8317c433e29140b9e78444664e70aeb59514c19cfef39caa95ca1ad5c15",
+        "30dda485406c73d83d9bda923f91c36f4e2e2979f8a29805741eb4ecbcfdad6d"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-003",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "48090f84c8f6e40ce89f5e5b6fd13016deb38047cbca842ed6ec0c2d51d13978",
+        "6a0b32469f4689cafb33d4108a77c5d0845389029f817b26abf8fb2012223deb"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-004",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "9414fa53354dc3dc5e356b65444b3551317d53867a50b8eca534182f80b9dca1",
+        "3194a4f9c59a676561bc28a0fdc24b9a8d3ecb1f2112b21fd2ffc09c443c4a41"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-005",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "89d7b35b23625d9cf3498d890b5e47fe4d5ac90082aea0bd4632a69109ab1138",
+        "017e35cb1cde73b66fd85fd277a6fbf253b11ed9205cca78679d1a2353e4cbc7"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-006",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "2d0b4d0876bf2e0073572e27e24914311f4bad4083fb11322422959d5921ee07",
+        "70f008d4f480ef91bac4e5b6ff9ee78ab6ec6f1a6995dc0b6263c592461af751"
+      ],
+      "initial_status": "verified"
+    },
+    {
+      "pair_key": "Case-007",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "2d171984a2033c1a9c5c07bf89edbf1a5abd3d7cea2091294d25f1d98d5409d3",
+        "bdc64673bbd4cad54a11c47407d94af301b3ad0ec88d7406207c2eccbc4e9533"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-008",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "6442a0ffc8247d8159acb46f52e3c5f0df848e04324a36146f4cdd98c0424bc9",
+        "dff78555778b6aa980e79806b334f95efdbc586ebc90d0c43789dfecc2ebbe04"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-009",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "773c0e1d8537d6d0b18a6ea51b288625aafb0452afcfce22f9c865868f2ab59f",
+        "251e1bc1a62cf7c232a066e6dfc0b0456b2547a124c22fb5fd1309d6a78e95b9"
+      ],
+      "initial_status": "verified"
+    },
+    {
+      "pair_key": "Case-010",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "adbd89d0b6708a6e2491cf1cf2a8f6de2f366077d756cb347e074a42d5d54244",
+        "4c782960539b30e4b052b19fbfe9c499e7ad0dfa7618b12b76b6d38424ca385f"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-011",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "645ec0d66595f26dac243777e37842cfeb7c5539c1a1931b381b61612ab49150",
+        "d6b1e4302ab8150b847eabfb6114afdb063460dd8dcb92c8dbc7133f346779b4"
+      ],
+      "initial_status": "requires_review"
+    },
+    {
+      "pair_key": "Case-012",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "20cc338259629b7d70ce9319fc14e7fc043b709c5193d6c899c485406c0f01ac",
+        "72d37021eaaf1550d6b473846d6e4ae25410d2ae239d34f545df2d4742bd19e0"
+      ],
+      "initial_status": "requires_review"
+    }
+  ],
+  "prompts": {
+    "Q1": "Assess the pleural space. Describe visible abnormalities, no visible change, unclear or not assessable, with supporting morphology.",
+    "Q3": "Give a complete thoracic radiographic report. Survey each region in order. For every region give visible abnormalities, no visible change, unclear or not assessable, with supporting morphology and projection.\n1. Technical quality, rotation, inspiration, exposure and field of view.\n2. Thoracic wall, soft tissues and subcutaneous tissues.\n3. Ribs, sternum, vertebrae and included shoulder girdle.\n4. Diaphragm, costophrenic angles and visible cranial abdomen.\n5. Pleural space, fissures, lung margins and chest wall relationship.\n6. Mediastinal width, position, contours and visible lymph nodes.\n7. Tracheal course, lumen, carina and main bronchi.\n8. Visible esophagus and adjacent structures.\n9. Cardiac silhouette size, shape, position and contact surfaces.\n10. Great vessels, pulmonary arteries and veins.\n11. Pulmonary volume, opacity, distribution, airway patterns and focal lesions.\n12. Incidental changes and devices."
+  },
+  "common": "Feline thoracic radiograph. Single projection: VIEW. No history. Base your assessment only on this image. Give a concise English report. For each requested region, give one short line with its name, visible evidence, interpretation and uncertainty. Explicitly distinguish no visible change from inability to assess. Nonvisualization does not exclude disease. End with a concise impression.\n",
+  "spec": {
+    "GPT": {
+      "model": "gpt-6.2-sol",
+      "price": 2.5
+    },
+    "Opus": {
+      "model": "claude-opus-5-5",
+      "price": 4
+    }
+  },
+  "effort": "medium",
+  "limit": 3000,
+  "budgetPerArmUsd": 5,
+  "code": "11d9bfad9f7f5b10bd7b094480fbff583cc8630a9029d859ca9918fbb40e7023",
+  "researchOnly": true,
+  "correction": "Against Q0, reverse 004 and 010 image order. LL, then frontal. DV/VD from source labels.",
+  "rubric": "Blind extraction per image: present requires affirmative or favored fluid/effusion; equivocal, possible or competing explanations uncertain; explicit negative or normal pleura not_seen; silence about pleura, uninterpreted signs or inadequate view not_assessable. Generic disclaimer alone does not change explicit negative. SessionReading.merge then vote."
+}

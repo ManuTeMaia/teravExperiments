@@ -2,7 +2,7 @@
 !.env.example
 node_modules/
 data/
-runs/
+runs/echo-E0-E4
 private/
 .venv/
 __pycache__/

@@ -1,0 +1,1802 @@
+[
+  {
+    "code": "Case-001",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-002",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-003",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-004",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-005",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-006",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-007",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-008",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-009",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-010",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "?+",
+        "?+",
+        "?+"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "-+",
+        "-+",
+        "-+"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-011",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "+?",
+        "+-",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+-",
+        "+-",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-012",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "+?",
+        "+?",
+        "+?"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+?",
+        "+?",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-013",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-014",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-015",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-016",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-017",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-?",
+        "-+",
+        "-?"
+      ],
+      "reps": "?+?",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "present",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "-?",
+        "-?",
+        "-?"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-018",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-019",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-020",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-021",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-022",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "+?",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-023",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-024",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "?-",
+        "--"
+      ],
+      "reps": "-?-",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-025",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-026",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-027",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "?+"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-028",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-029",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-030",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-031",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-032",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "-?",
+        "?-",
+        "??"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-033",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-034",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-035",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-036",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-037",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-?",
+        "-?",
+        "-?"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-038",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-039",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-040",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-041",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-042",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "?-",
+        "??",
+        "??"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-043",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "-?",
+        "-?",
+        "-?"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-044",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-?",
+        "--",
+        "--"
+      ],
+      "reps": "?--",
+      "single": "uncertain",
+      "majority": "not_seen",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-045",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-?",
+        "-?",
+        "-?"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-046",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "?-",
+        "?-",
+        "?-"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-047",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-+",
+        "-?",
+        "-+"
+      ],
+      "reps": "+?+",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "uncertain",
+      "anyPositive": "present",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-048",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "??",
+        "??",
+        "??"
+      ],
+      "reps": "???",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-049",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-050",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+-",
+        "+-",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-051",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "?-",
+        "?-"
+      ],
+      "reps": "-??",
+      "single": "not_seen",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-052",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "-+",
+        "??",
+        "-+"
+      ],
+      "reps": "+?+",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "uncertain",
+      "anyPositive": "present",
+      "stable": false
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "-?"
+      ],
+      "reps": "--?",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "uncertain",
+      "anyPositive": "uncertain",
+      "stable": false
+    }
+  },
+  {
+    "code": "Case-053",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+-",
+        "+-",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-054",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+-",
+        "++",
+        "+-"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-055",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+?",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-056",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-057",
+    "session": "conditional",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "?+"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-058",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "--",
+        "--",
+        "--"
+      ],
+      "reps": "---",
+      "single": "not_seen",
+      "majority": "not_seen",
+      "unanimous": "not_seen",
+      "anyPositive": "not_seen",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-059",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "++",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "+?",
+        "++",
+        "++"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    }
+  },
+  {
+    "code": "Case-060",
+    "session": "consistent_headers",
+    "Q0": {
+      "views": [
+        "?+",
+        "-+",
+        "?+"
+      ],
+      "reps": "+++",
+      "single": "present",
+      "majority": "present",
+      "unanimous": "present",
+      "anyPositive": "present",
+      "stable": true
+    },
+    "Q1": {
+      "views": [
+        "-?",
+        "-?",
+        "-+"
+      ],
+      "reps": "??+",
+      "single": "uncertain",
+      "majority": "uncertain",
+      "unanimous": "uncertain",
+      "anyPositive": "present",
+      "stable": false
+    }
+  }
+]

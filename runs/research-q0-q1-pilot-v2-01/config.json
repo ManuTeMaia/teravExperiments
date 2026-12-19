@@ -1,0 +1,1132 @@
+{
+  "model": "gpt-6.2-sol",
+  "budget": 10,
+  "rates": {
+    "input": 2.5,
+    "output": 10,
+    "ceiling": 32768
+  },
+  "manifest": "b7099c27cf433346965647d8ee1f2b0be80fcaf3d363240528c58a1fbc4b1d54",
+  "pairs": [
+    {
+      "code": "Case-001",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "81dd09295b4d5ef0e9a894144ecb959b227e48e06cd763d4c74746a8a5e2e440",
+        "8182f30ca12d09f1b7c2bab1a545629faa33d35041eb63674362cd0dbd32d90c"
+      ],
+      "gap_seconds": 52,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-002",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "e1e3fc3c60f4ca12d0e2abacbc70e05a3285cef0c4168cd64b5c3a738e7aff8c",
+        "548ac706f2a570eb5289044a1e4b8b6286f4320f5fc61a327ea3965ba53dd0d8"
+      ],
+      "gap_seconds": 282,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-003",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "59cbb0e40199f6b5a765abbb0ea182a377a93ea4be734708d71439e91d8f3e13",
+        "0b789f5f46f0852dfa7ad623fb6cdac94e06153707e387cda4e8a5dec287fc7b"
+      ],
+      "gap_seconds": 160,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-004",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "ae547105efd7f7729e4efe06b97872f04c8254787ce6c9dbb3ac449e14f8d51a",
+        "759482b02c36ff6ba4f5b23225f6825e948b66f5d9673b1d0aab58b83d810313"
+      ],
+      "gap_seconds": 107,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-005",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "1059050f7fb504a83eea1669536cc274a2fb5dbc398686f5b43d295d56b8703d",
+        "9e6a74a71a54f74912eb5f2173ef4cdfd13b6998a7077e040d4e670c320654cd"
+      ],
+      "gap_seconds": 132,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-006",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "a7e2640c4cf75d4904b381cb8f3397e73f3624ba84ac861fdab916edb2b5c4ae",
+        "690774ef385c56bd78c5898bf32fe1e37c3a24b2d93c25bb8c7f0dd93b9573b5"
+      ],
+      "gap_seconds": 325,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-007",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "c3fd266e5ef44b1b9b09f4c3f41aae83b301af898267fff1b3020abd0f6640b0",
+        "9685825601d03cebff6a6bfdc84cd5edc0c3fbb6fc6b637adf70343e1f2d26ac"
+      ],
+      "gap_seconds": 128,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-008",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "410f2509cdf413e231c0a3ce2aac4f8a5adc74dd042215e17af1be7b64d5b4d7",
+        "e6efa6574abd69f8f869fd39b758ee5e3fcebed7021c70d80926606db20d806a"
+      ],
+      "gap_seconds": 157,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-009",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "1352dd5af02f5caf5203ea40318205cfe2324b6f1227f75a574042778af08e30",
+        "da8f091d7559b2b34324bbca2cb92d5afa72eddc4cb1ee63e5bb6652871e34df"
+      ],
+      "gap_seconds": 62,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-010",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "12e8c58859d03114389b7d476365a66f2678b3320122fbb69a41366df16697ae",
+        "6620aaf9f652215447f55234e1746f0dc789c51fa151e0a67b70da65b9c9c2e8"
+      ],
+      "gap_seconds": 150,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-011",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "26732ca861d557992eb3eaab4c0ba8016eb75bb92f3eb099fbb9fa4ed97a0e8f",
+        "88054427882044ec5b295cdef4e38d26839db43b628f9e5e2875cddf4daa15a9"
+      ],
+      "gap_seconds": 81,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-012",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "02d5d6f44354485d8e29fce569f7c3a724d839d642353213dfa0af4e09b66620",
+        "a26f3a58c0ed37022838bab97dc045a02e65b03046e2829e08a1a810be45ed6e"
+      ],
+      "gap_seconds": 106,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-013",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "c7e5258e445149ce261748b4e43c8780d46e7c76577170a0d219419165c85f41",
+        "c840d246c9d4337922c8fb041138cc8a15b78baa07ccd9f9727a4c44362c3221"
+      ],
+      "gap_seconds": 43,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-014",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "2bb75a1c71462abab0e4e419695a4e2efbb20f01efdc7c0aee1157cfd381fa70",
+        "38743c7eae93ab6e5ffe5fd12485136e34b8f2d62cab3aa73030cbbc03d1d21a"
+      ],
+      "gap_seconds": 155,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-015",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "b86c35ad4588bf5fe74d77711500669b4af952779c1282183ddb889c20259307",
+        "bade9ffc9061e299f911f8661922a7690c8f1704ab1c6a7cff65f08717814566"
+      ],
+      "gap_seconds": 448,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-016",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "1036b5a657aa797928a028a40ebd3d9aca1edaa2fd474f27e561de31d6715489",
+        "055cc425a745ba56e16a42fb8a94ea0f8121b571d7d3b886b7d810a68c02a384"
+      ],
+      "gap_seconds": 214,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-017",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "ebf3b8dbdfcafa1c4b68fdc3939af4dbf45c16d44041a0c8f90facd21981bf2a",
+        "ca136f06a26781626012e322f3c7a26102e1c7b02bdcf0c7fd8a81829ed66ae3"
+      ],
+      "gap_seconds": 381,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-018",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "6007722e7dbefd9c8a888b40820ef1572ea56a57e09512ba9d0ade32875a4411",
+        "3f68e6eda631caa1e3da44eb865d8c3fed4ee2a663480190f602531fd585f772"
+      ],
+      "gap_seconds": 124,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-019",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "94dbfa6cf517edda4bd53dfea015aa8cf39657ba78b5191b669f503f1a86b7b7",
+        "c59572bfb809778ae239e90c62daea23bfc25add157bf11f9127040473396942"
+      ],
+      "gap_seconds": 314,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-020",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "1b926cb31f65a6e47e461c4bea2581d2222778bbc4f9a63915f6b1713ec257b5",
+        "9fb9682c5d2296d12bc17489984853dd3410cb2adcd70878a717023ed35905c9"
+      ],
+      "gap_seconds": 106,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-021",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "42bf270038f25b245a9303ed13d3795d821886a852d46c6826d4d65b1f988974",
+        "c40307a4dca82e0e3c9b81778be0becb31875bdb4b0014b808fcdcb9d0aeaff2"
+      ],
+      "gap_seconds": 121,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-022",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "a51d9f5e6f292d0903157a73440baf60c0afcdf95dd4f6b3e1cd64ac5213a91e",
+        "2167695af5b7da67ea75539b14a367c83b70ccfeaf0f0a107463ea853458360d"
+      ],
+      "gap_seconds": 234,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-023",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "59e7ad3437bacaea2fa0da7e1dce4ffa14ab2889b6f6729769b7dae111f442d3",
+        "31d4dd3f34fe6d41156dbd0cf37e6e1ce05262b1f052a79fa7f34d8deb4ed3fd"
+      ],
+      "gap_seconds": 49,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-024",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "67c38ef2dc0eaca31553ea11a075006a0c11d0d4018b00f631841e6043764630",
+        "6d2bc465a029df9971325785524798b284e72e2f54f10d3d4fceb2c08fd49591"
+      ],
+      "gap_seconds": 89,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-025",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "8ac098897ae0c899b292a9f40d1cd4c593598ed91f259ec79eae9dc77b0d48fa",
+        "e911c451fa3bdbe49028488ce330b9fedada4510668103624c1cb7775a7fb63f"
+      ],
+      "gap_seconds": 395,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-026",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "88c4962d665091f2a69477a8d5d260287305f1795276000e95ae3fc72be9df7b",
+        "7306e5e553f01f06888eb9beb9d98f715dc16662f35d5fee292a5a881a8cfd35"
+      ],
+      "gap_seconds": 146,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-027",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "317dc2e7b99fff06be102b036a569d2059c3c2e47f912b6a597a0cadfb56df14",
+        "3989def3e4bc2e9b2547f6cb67cea59b49b5bfbf341c3a462adb029d2a4788f2"
+      ],
+      "gap_seconds": 89,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-028",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "dcac2723345b183ee987704bdfe4f8b9e1f26d3c0a73d5f4be61fb56230752ed",
+        "550a2ef5b2f51bcc226ab5d46081b36fb7e83fc6fde73eaf5463b8861b762b17"
+      ],
+      "gap_seconds": 79,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-029",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "f8967f33cf332f9e65615c57f713e7dee03cc766ca320c76dae330ec7f0ff5e8",
+        "cc9c27e59edd40c5f04df98b3cc5f87487e6c3db555085951aa8171a5e948837"
+      ],
+      "gap_seconds": 56,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-030",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "a289a6324748f2ef10e6839ca71655671419a5bfd5054797afb0874deee3fa5e",
+        "a8e11e29e4b88a64d3d900135eadcd48b60b562b7fcc8d5633d4cb8d12d9cc73"
+      ],
+      "gap_seconds": 280,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-031",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "d16d91b42c7354e5f5ea0be8b39c228e2b8539659859cb8cd6aa01601233e210",
+        "075e547898bbccc4650f13b35b86f7d3cf975cf91819d684a225136275ba9acd"
+      ],
+      "gap_seconds": 289,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-032",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "2f80f5eac1b155a1cdb96112564fc321bdab35fef372f7e846b7ea4f2b30be10",
+        "dda9b7835fec82b56454e8227caf4635b63ae42510b41840b3aa4d4dc69df766"
+      ],
+      "gap_seconds": 168,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-033",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "df3f652e8b182f11177c8715c33705b1e1645257fff96c41a9768b90da9d2373",
+        "b508a5cf5a8444ffd5c3a22ee18236c84e9d9dbf9d3b78dce852f4e3fe78e192"
+      ],
+      "gap_seconds": 136,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-034",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "913b33b78341af578e799b1df9e886bc324adbc84d7cfb875762d3280a2557bf",
+        "1607c1fa0178a105915bbd91ec18938ba9bf52117be9bc5bf7e117879a9b7ee9"
+      ],
+      "gap_seconds": 208,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-035",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "99ad4c48df69f4bd5d3db9ec7a0b15221232b79ddceeb8eb16f3f39fa56e3a17",
+        "2b7f3244c2c9cd8b38e24ae04da8c8518c3b40c75ca3edcb72cc9f310bad2c83"
+      ],
+      "gap_seconds": 352,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-036",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "a73f1959ed612dcec21b007739473f2876e0797c5dcd6208e7f7d7513f620923",
+        "176625b888e33d66e83ef2b2ce8daf6a51fd8469bab44865db389f75b87a7ea9"
+      ],
+      "gap_seconds": 114,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-037",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "1e2294f8284fcef182e08a84f0e63c6660a26476e530484c170a7d55ed9470ad",
+        "2f1193431eaaff0eff8bd5a3a3130f6294d4b0848a1f8d54f360bac2d2b36fb0"
+      ],
+      "gap_seconds": 531,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-038",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "5351c7f6a405771597445c4aeb850a592b2f1484f3bb6ec3fd4f68bf77233c39",
+        "c713bfe4405ac9023a6d74498ef802e00cbe9a49e520cd7c535063fb71f7fb41"
+      ],
+      "gap_seconds": 108,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-039",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "b92d52f8807e6463ad57386134f6d9211c2e6c3f72182068b4358181aba2ec1f",
+        "5a795a0eb8bcaefc89be52b004e25944206765c5839e6601588f8c1beba38f27"
+      ],
+      "gap_seconds": 84,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-040",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "dab180803d08ef28dcbb9a5d9f66c4fb1d877a6bfd50a87c3073d3226d978141",
+        "b54864a7bafc3d627c1e34148efd057b83187163ea61288de0106dc7c39203bd"
+      ],
+      "gap_seconds": 284,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-041",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "1d1eeea8e26e7f0bd077ac0c95d4d35d1c4e3fad574c3422ff4d17af2f2ddb1a",
+        "7719f6386b0b38806dbe945fe0499f2969c53e50bddd52d33e10354b3c858f0f"
+      ],
+      "gap_seconds": 139,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-042",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "5a4416cc01543ee02a5a1f16fd56cf16ce063e13f1e335b382a93be82d352f93",
+        "640d987e834b4ff4b161102ee4e13cc346aca2100d4f4303112699aed6169c7c"
+      ],
+      "gap_seconds": 86,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-043",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "e10f692b870153c6410d7c0cc2b13f50edf9fc20755a2038330c8599929e4b24",
+        "3ca04ae88fe0760c1568f8767d2f9a90d63ee757ee061e787cf66fdf76fb8a28"
+      ],
+      "gap_seconds": 18,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-044",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "76a0f73691fa1c571593101dcd47ffe0618ff56a2416428451a0dc59412f10ee",
+        "54571ad40c2181be3ede4f7da1e3f2bcae4e0ffd67b1b67b053e5f2cdbc35eff"
+      ],
+      "gap_seconds": 83,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-045",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "8ec96461d42015819fa1f08c3eeabcc42d5e986b5dc5d5d3bed6f8dcb090a22a",
+        "1d60f5bab58a8576faf0ee968cb2ed7158ae8603620c1ca0c9b050b1851b26b0"
+      ],
+      "gap_seconds": 133,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-046",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "f18bb5948e528518aec8d5636a360668a2eac6489d0cfdc81e1b29cc44ee3504",
+        "f618d724117782438f6324f095a3894ceeeeb51135562f18e4f2e4cef54deea1"
+      ],
+      "gap_seconds": 353,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-047",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "46a94be8ad0371ca808884a32f0614827be76f86261f35cfcaa9b9231cb305a2",
+        "4725e7d5f78feb3c8432d51a1afbbdf30d2e18c35c29d9f1a19e8986305dfb30"
+      ],
+      "gap_seconds": 331,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-048",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "13eb0defdf5cbe8be5b19b96526402da46f8ae4efd10e2ae0c56254ad1e7e18f",
+        "1ff3d63829ab41d7d2e72feae26d22fa5b82bdaa0ae5da89301575947a75af8b"
+      ],
+      "gap_seconds": 87,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-049",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "50cf5e6e4da255660cce907c58159b819fb4eb9fafa95357df725f9ce1285987",
+        "931374907a8713b7ba2f8d2a0b8c30f6947b21cfaf4bb559a89e2b9502266a70"
+      ],
+      "gap_seconds": 311,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-050",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "6fd1b10edd3c930a5d0696fa4b97b2d89ec313115a34595162876d6852021b97",
+        "56c2d22a02d37f572115082a12284774273d47061302ca05eeaea0fce604ce7b"
+      ],
+      "gap_seconds": 125,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-051",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "d4aafd85dd43b74e789459eab701511fbb07eefb05908a30624f71cc26221eb9",
+        "a3d8da6c80360232f01c66a24a28eb6257ebae74185071d49c7d159a092e185e"
+      ],
+      "gap_seconds": 33,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-052",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "00a173b483d37806d571e7fb0c97cf5d686327049540c8493ba2a2a59722e7c7",
+        "e53789a59dcbd6b10a939e6f9d4a7a6848a5a875b603a4242a2727adad8b64fa"
+      ],
+      "gap_seconds": 102,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-053",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "4a9e1ccafc586832f5f422e4fd849adac38fe76ec4b7895ffc48bf126d5cf633",
+        "85b572f19c88ab1b9054ec31a890bbee156ffc3a68ebb9acbcff8ca264a782a3"
+      ],
+      "gap_seconds": 53,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-054",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "6d2b4dbe78b25d3188e12753d4d93fcd785bd0f073bbfe33e2261d9db746aec5",
+        "affb0bb87614ab934a8b37b6e25ceb89bd3e0faf00a2317230a6a1f8eb318990"
+      ],
+      "gap_seconds": 450,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-055",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "6c451deebd5abb986116180b4469d56cd87dfa18ded2ebe35f3282aed787f85e",
+        "c4b75f3fdf0f20da14d8bd010eadb88096d3f074d4c8c12bdf611b8d13ef14c3"
+      ],
+      "gap_seconds": 78,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-056",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "a6e16b38daec07ae9a73263272e3cbf22f554372681dd20f76a42da111fa952f",
+        "f87fca9585905862af809ecdc5ea7b6c3e13d484d8967404ff4bfde2946e2768"
+      ],
+      "gap_seconds": 440,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-057",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "18c50abe10f02b3ddafa91f9f3096c778654ce3be437f94efa17f5a5a1112cc8",
+        "80417471b24c5ed5a46d1a3e711978a9ff645d41afe9f51d7c457be842a44e7f"
+      ],
+      "gap_seconds": 101,
+      "reasons": [
+        "different_studies"
+      ],
+      "research_only": true,
+      "research_session": "conditional",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-058",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "DV"
+      ],
+      "hashes": [
+        "95cc462839898c1d76a4f19c9e8e4925098becb0d4655a69011f1008a2b81a9c",
+        "5436545459b0bc4944145f0d485f027a2179dbf47986b9247436568783102166"
+      ],
+      "gap_seconds": 169,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-059",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "4c78e4ad625ac1ffba2fac1258a7a10873701dee48a28697b7df3656fc7b73df",
+        "1220fc2da28ad292148bae82b31af5aad6b7179df5c2bcd60aa235a1a354b825"
+      ],
+      "gap_seconds": 62,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    },
+    {
+      "code": "Case-060",
+      "version": "62a6f8bcee1b54f96c674b094470f0b398123bd0add40f38e397086cda1c04ef",
+      "views": [
+        "LL",
+        "VD"
+      ],
+      "hashes": [
+        "cc5409f0cefd925dcd273676e31871dafb0444ac8b5c2e616899769750d4e012",
+        "1e7956b2e2adfcb077a2dba0cbcac194e96939c9298abb405b23cc84ee183e98"
+      ],
+      "gap_seconds": 54,
+      "reasons": [],
+      "research_only": true,
+      "research_session": "consistent_headers",
+      "expert_approved": false
+    }
+  ],
+  "directPrompt": "Feline thoracic radiographs. Is pleural effusion visible? Report evidence by view, limitations and conflicts. Do not infer history. A positive observation is not cancelled by a negative view. Use not_seen only for an adequately assessed region; nonvisualization does not rule out disease. Return present, not_seen, uncertain or not_assessable.",
+  "q1": "Feline thoracic radiograph. Single projection: VIEW. No history. Base your assessment only on this image. Give a concise English report. For each requested region, give one short line with its name, visible evidence, interpretation and uncertainty. Explicitly distinguish no visible change from inability to assess. Nonvisualization does not exclude disease. End with a concise impression.\nAssess the pleural space. Describe visible abnormalities, no visible change, unclear or not assessable, with supporting morphology.",
+  "rubric": "Blind extraction per image: present requires affirmative or favored fluid/effusion; equivocal, possible or competing explanations uncertain; explicit negative or normal pleura not_seen; silence about pleura, uninterpreted signs or inadequate view not_assessable. Generic disclaimer alone does not change explicit negative. SessionReading.merge then vote.",
+  "effort": "medium",
+  "detail": "high",
+  "researchOnly": true,
+  "code": [
+    "3c9f0444e5f091b9d0f264739c50bec6e8df9841f4b7f53da28c96364f35ed35",
+    "b052d1d08c934aceff5790b8dbac323fca6eab8250987f24bc180ae997e411d9",
+    "f572c632fd356ed08e914f3d4d74a8b1676c2fb82d35f960011a3083e4c36c16",
+    "31ad02da8456faeff558b0b328723b0e09c217da18ebc4d6ffca8dd61c75fc0f"
+  ]
+}
